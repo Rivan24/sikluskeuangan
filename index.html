@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keuangan Bulanan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>Keuangan Bulanan</h1>
+
+  <div class="box">
+    <label>Pemasukan Bulanan</label>
+    <input type="text" id="income" placeholder="Contoh: 5.000.000">
+    <button onclick="saveIncome()">Simpan Pemasukan</button>
+  </div>
+
+  <div class="box">
+    <label>Pengeluaran</label>
+    <input type="text" id="expenseName" placeholder="Nama pengeluaran">
+    <input type="text" id="expenseAmount" placeholder="Contoh: 2.000.000">
+    <button onclick="addExpense()">Tambah Pengeluaran</button>
+  </div>
+
+  <div class="box">
+    <h3>Daftar Pengeluaran</h3>
+    <ul id="expenseList"></ul>
+  </div>
+
+  <div class="summary">
+    <p>Total Pengeluaran: <span id="totalExpense">Rp 0</span></p>
+    <p>Sisa Uang: <span id="balance">Rp 0</span></p>
+  </div>
+
+  <button class="reset" onclick="resetData()">Reset Data</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
